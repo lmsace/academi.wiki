@@ -39,7 +39,7 @@ To configure the theme and its behaviour, please visit:
 
 There, you find multiple setting pages:
 
-### Tab "General Settings"
+### General
 
 In this tab there are the following settings:
 
@@ -146,7 +146,7 @@ With this setting, you can upload your own preset files to alter the theme's app
 ![preset](https://github.com/lmsace/academi/assets/98076459/8024a8c9-b92a-4813-aa55-276891d5ae85)
 
 
-### Tab "HomePage Slider"
+### HomePage Slider
 
 #### Front page Slide show
 
@@ -244,7 +244,7 @@ With this setting, you can specify different positions for the slide content (ti
 
 ![contentposition](https://github.com/lmsace/academi/assets/98076459/4150dc73-059a-463b-a900-1efedf3b13ad)
 
-### Tab "Promoted Course Settings"
+### Promoted Course
 
 **Activate Block**
 
@@ -270,7 +270,7 @@ With this setting, you can provide the IDs of promoted courses separated by comm
 
 ![pcourses](https://github.com/lmsace/academi/assets/98076459/289a1fac-8c44-4efb-8826-65b10e248a03)
 
-### Tab "Site Features"
+### Site Features
 
 **Activate Block**
 
@@ -337,3 +337,4 @@ Using this setting, you can input the name of the icon you want to use for this 
 With this setting, you can upload a custom image for the "Featured element." We recommend using images with dimensions of 75 x 75 pixels.
 
 ![image](https://github.com/lmsace/academi/assets/98076459/028f91fe-614b-47e1-928b-61d602fd1b35)
+
