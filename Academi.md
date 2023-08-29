@@ -18,7 +18,7 @@ You can install the theme academi plugin using the Moodle plugin installer. Here
 4. Go to "*`Site administration -> Notifications`*" , here on "*`Plugins check`*" page you will see the academi theme in listing.
 5. Click the "Upgrade Moodle database now" button displayed on bottom of the page.
 6. You will get success message once the theme installed successfully.
-7. By clicking "Continue" button on success page , you will get options to change the academi theme settings.
+7. By clicking "*`Continue`*" button on success page , you will get options to change the academi theme settings.
 
 Steps to set academi theme as default theme for your moodle system
 
@@ -27,7 +27,7 @@ Steps to set academi theme as default theme for your moodle system
 3. Click the "Change theme" button for device type as "Default"
 4. It will list all the available themes for "Default device"
 5. Then click "Use theme" button on "Academi theme"
-6. Next click the "Continue" button ,thats it.
+6. Next click the "*`Continue`*" button ,thats it.
 7. Cheers, you have done it !!!
 
 ## Usage & Settings
@@ -39,7 +39,7 @@ To configure the theme and its behaviour, please visit:
 
 There, you find multiple setting pages:
 
-### General
+## General
 
 In this tab there are the following settings:
 
@@ -146,9 +146,9 @@ With this setting, you can upload your own preset files to alter the theme's app
 ![preset](https://github.com/lmsace/academi/assets/98076459/8024a8c9-b92a-4813-aa55-276891d5ae85)
 
 
-### HomePage Slider
+## HomePage Slider
 
-#### Front page Slide show
+### Front page Slide show
 
 This feature generates a slideshow with a maximum of twelve slides, allowing you to highlight crucial aspects of your site. The slideshow is designed to be responsive, adjusting the image height based on the screen size. The recommended height is 418px. The width is set to 100%, resulting in a reduced actual height if the width exceeds the screen size. When the screen size is smaller, the height is dynamically decreased without requiring separate images.
 
@@ -182,7 +182,7 @@ With this setting, begin by using the "Select the number of slides" option and t
 
 ![numberofslide](https://github.com/lmsace/academi/assets/98076459/563fdbc9-5929-429c-88b2-0927998da4a3)
 
-#### Slide settings
+### Slide settings
 
 **Status**
 
@@ -244,7 +244,15 @@ With this setting, you can specify different positions for the slide content (ti
 
 ![contentposition](https://github.com/lmsace/academi/assets/98076459/4150dc73-059a-463b-a900-1efedf3b13ad)
 
-### Promoted Course
+## Promoted Course
+
+Welcome to the Promoted Courses section, your gateway to showcasing tailored educational offerings on the forefront of your site's front page. With this dynamic feature, you have the power to spotlight your most relevant and captivating courses, right where visitors land.
+
+Step into a realm of versatile designs specially crafted for the Promoted Courses block. Our team has meticulously developed a range of captivating layouts that seamlessly integrate with your website's aesthetics. Whether you're focused on professional development, academic pursuits, or skill enhancement, this block offers the ideal canvas to highlight the courses that matter most.
+
+Imagine a fluid and immersive experience, where each course takes center stage in its dedicated space. Visitors are drawn into a journey of exploration, guided by a visual narrative that underscores the value of your educational offerings.
+
+![Academi](https://github.com/lmsace/academi/assets/98076459/8e6a0275-231f-4955-b656-beacdc64dde2)
 
 **Activate Block**
 
@@ -270,7 +278,7 @@ With this setting, you can provide the IDs of promoted courses separated by comm
 
 ![pcourses](https://github.com/lmsace/academi/assets/98076459/289a1fac-8c44-4efb-8826-65b10e248a03)
 
-### Site Features
+## Site Features
 
 **Activate Block**
 
@@ -306,7 +314,7 @@ To utilize this setting, start by utilizing the "Select the number of site featu
 
 ![numbersitefeature](https://github.com/lmsace/academi/assets/98076459/0cacd679-635e-486b-8241-dd181eadd4ac)
 
-#### Site features settings
+### Site features settings
 
 **Activate block**
 
@@ -338,3 +346,238 @@ With this setting, you can upload a custom image for the "Featured element." We 
 
 ![image](https://github.com/lmsace/academi/assets/98076459/028f91fe-614b-47e1-928b-61d602fd1b35)
 
+## Marketing Spot
+
+In the "Academi" theme, a marketing spot serves as a prominent area where you can effectively highlight important content, products, or promotions on your site's front page. This feature allows you to grab visitors' attention and convey key messages.
+
+**Activate Block**
+
+This option enables you to manage the visibility of the Marketing spot block and effectively control the content displayed on the front page.
+
+![status](https://github.com/lmsace/academi/assets/98076459/b60d1d2f-0091-46f2-ac93-55d6e2315c70)
+
+**Title**
+
+Using this setting, you can input text for the title of the Marketing Spot block on the front page.
+Enter a catchy and concise title for the marketing spot. This title will draw the visitors' attention and provide context for the content.
+
+![title](https://github.com/lmsace/academi/assets/98076459/09b7f054-ae56-4ab8-9b38-b2cb68c77359)
+
+**Description**
+
+By utilizing this configuration, you can provide a description for the title of the Marketing Spot on the front page of the site.
+
+![description](https://github.com/lmsace/academi/assets/98076459/86c1c8ba-a460-46cc-b904-1ee40ff2015d)
+
+**Content**
+
+Through this setting, you can input the content to be displayed in the Marketing Spot on the front page.
+Add a brief content description that further explains the purpose of the marketing spot or provides more information about what's being showcased.
+
+![content](https://github.com/lmsace/academi/assets/98076459/95ef5f89-89ce-469c-b579-38435edf46c9)
+
+**Media**
+
+Use the provided image upload functionality to select and upload an image file. Ensure that the image format is one of the supported types, such as .gif, .jpe, .jpeg, .jpg, .png, .svg, or .svgz. This image will visually represent the content you're promoting.
+
+![media](https://github.com/lmsace/academi/assets/98076459/fede2144-1e10-4a0c-890e-199dd5dfda10)
+
+## Jumbotron
+
+The Jumbotron block in the "Academi" theme offers a chance to create a powerful initial impact and communicate the core of your site or organization. Its central placement makes it an excellent space for delivering concise, compelling, and visually appealing information.
+
+**Activate block**
+
+This option allows you to control the visibility of the Jumbotron block and effectively manage the content displayed on the front page.
+
+![status](https://github.com/lmsace/academi/assets/98076459/66a742ac-a463-4607-8dea-741f4bbdbb15)
+
+**Title**
+
+Utilizing this setting, you can enter text for the title of the Jumbotron block on the front page. Craft a captivating and succinct title for the Jumbotron. This title will capture visitors' attention and offer context for the content.
+
+![title](https://github.com/lmsace/academi/assets/98076459/34c2fc88-9b04-4fd9-b95f-ce8da73569fa)
+
+**Description**
+
+By utilizing this setting, you have the ability to input the content that will be showcased in the Jumbotron on the front page. Include a concise content description that provides additional insight into the purpose of the Jumbotron or offers more details about the content being featured.
+
+![description](https://github.com/lmsace/academi/assets/98076459/40c9b1a5-bdf6-475b-b40f-b5dda5ac4730)
+
+**Button Text**
+
+Using this setting, you can specify the text for the button on the Jumbotron using this option. If you choose not to include a button on your slide, you can leave this field blank.
+
+![btntext](https://github.com/lmsace/academi/assets/98076459/d5e424b8-7feb-4176-abe6-47ced48059a1)
+
+**Button Link**
+
+Through this setting, you can define the link for the button on the Jumbotron using this option. Input the URL or web address where you want the button to redirect users when it's clicked.
+
+![btnlink](https://github.com/lmsace/academi/assets/98076459/83cf5594-b8d9-469a-b0f4-0cb3b8bf6283)
+
+**Button target**
+
+Through this setting, upon selecting this option, clicking the button on the Jumbotron will result in opening the linked content in a separate browser tab or window. This action preserves the original page without any changes.
+
+![btntarget](https://github.com/lmsace/academi/assets/98076459/2e36b6a3-f579-451e-871b-da6919318e38)
+
+## Footer
+
+Discover our enhanced and highly responsive theme footer block, meticulously designed to elevate both functionality and visual appeal. With an additional footer block that seamlessly integrates, your website's footer is about to undergo a captivating transformation.
+
+Our meticulously crafted theme footer block is engineered to provide an unparalleled user experience. Its enhanced responsiveness ensures optimal display across various devices, from desktops to smartphones, making your website accessible to a wider audience.
+
+Moreover, the new footer block introduces an enticing glow, adding a touch of sophistication to the overall design. This subtle radiance draws attention to your footer section, creating an attractive focal point that engages visitors and encourages them to explore further.
+
+Experience the seamless blend of efficiency and aesthetics as our revamped footer block becomes an integral part of your website's identity. Elevate your online presence with a footer that not only delivers essential information but also enhances the visual appeal of your entire website. Welcome to the future of footers – dynamic, engaging, and designed to captivate.
+
+### Genral Footer Block
+
+**Footer background Image**
+
+In this section, you have the option to upload a background image for the footer block. If you choose to leave this section empty, the default background color will be displayed instead. This allows you to customize the visual appearance of the footer block according to your preferences.
+
+![footerbg](https://github.com/lmsace/academi/assets/98076459/ca5b26e9-f643-4d93-aef5-b2e621eae31b)
+
+**Footer Overlay Opacity**
+
+Using this setting, you can regulate the opacity level of the overlay within the footer block. This option is effective when a footer background image is present. The default value for this setting is 0.4, resulting in a 40% opacity for the overlay. This transparency enables the content behind it to be partially visible, creating a layered visual effect.
+
+![footeropacity](https://github.com/lmsace/academi/assets/98076459/317368e3-68ae-4280-b8be-a9134d515793)
+
+**Copyright**
+
+Using this setting, you can input the copyright information for your site. This copyright notice will be displayed at the bottom of the footer block.
+
+![copyright](https://github.com/lmsace/academi/assets/98076459/91e2732a-db60-42f5-b348-61bb6b9075ac)
+
+### Footer Block 1
+
+**Activate block**
+
+Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+
+![status](https://github.com/lmsace/academi/assets/98076459/492297be-2fb6-46d2-afe4-4f7ff196d414)
+
+**Title**
+
+Using this setting, you can input the text for the title of Footer Section 1 in the footer area.
+
+![title](https://github.com/lmsace/academi/assets/98076459/a7460896-ba04-44fd-a05d-e4ed1e2a1612)
+
+**Footerlogo Enable**
+
+By utilizing this setting, you can manage the visibility of the Footer logo, choosing to either display or hide it within the footer.
+
+![footerlogostatus](https://github.com/lmsace/academi/assets/98076459/7453182d-4c8b-44da-8508-d42da0e40e74)
+
+**Footer logo**
+
+You can upload your custom footer logo here if you wish to add it to the footer. The recommended dimensions for the image are 80 pixels in height and a reasonable width, with a minimum width of 205 pixels to ensure it fits appropriately within the footer.
+
+![footerlogo](https://github.com/lmsace/academi/assets/98076459/6558bda4-edd5-4dea-8393-0f62055b9394)
+
+**Footnote**
+
+Through this setting, you have the ability to input the content that you intend to display within the footer block. This setting is useful for showcasing your site's information or presenting other activities within the footer block.
+
+![footernote](https://github.com/lmsace/academi/assets/98076459/25605c21-eee8-40fa-b34a-2c4f3823583c)
+
+### Footer Block 2
+
+**Activate Block**
+
+Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+
+![status](https://github.com/lmsace/academi/assets/98076459/e68faccf-0684-433c-b114-ca90f8afd0e4)
+
+**Title**
+
+With this setting, you can input the text that will serve as the title for Footer Section 2 within the footer area.
+
+![title](https://github.com/lmsace/academi/assets/98076459/f674c565-7045-403e-b105-01f4019f37d1)
+
+**Info Links**
+
+By utilizing this setting, you have the capability to set up custom Info Links that will be displayed by the theme. Each line can include menu text, an optional link URL, an optional tooltip title, and an optional language code or a comma-separated list of codes. These language codes allow you to display the line to users of the specified language(s) only. The different elements within each line should be separated by pipe characters (|).
+
+![infolinks](https://github.com/lmsace/academi/assets/98076459/0ac36d47-17d4-470d-a96b-9d836e973429)
+
+### Footer Block 3
+
+**Activate Block**
+
+Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+
+![status](https://github.com/lmsace/academi/assets/98076459/dd96308f-67c5-4930-a660-51d8071bb643)
+
+**Title**
+
+With this setting, you can input the text that will serve as the title for Footer Section 3 within the footer area.
+
+![title](https://github.com/lmsace/academi/assets/98076459/77bfdd2d-b637-4c7a-88fc-acc5e3030e08)
+
+**Address**
+
+Through this setting, you can input your address details, and these details will be displayed in the footer block. This is a way to share your address information with visitors through the footer section of your site.
+
+![address](https://github.com/lmsace/academi/assets/98076459/945a7e6b-bd07-43b3-b8dd-b1a2ce94433a)
+
+**Email**
+
+Using this setting, you can input your email address to be displayed in the footer block. This feature makes it easier for visitors to contact you by providing a visible email contact in the footer section.
+
+![email](https://github.com/lmsace/academi/assets/98076459/d82071e2-3ab4-4be4-af87-c957be556a57)
+
+**Phone No**
+
+By utilizing this setting, you can input your phone number to be displayed in the footer block. This feature is helpful for visitors who may need to contact you via phone, as it provides a visible phone number within the footer section for easy access.
+
+![phonenumber](https://github.com/lmsace/academi/assets/98076459/b93e6b6a-7996-4514-86af-a5a8920df4e3)
+
+### Footer Block 4
+
+**Activate Block**
+
+Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+
+![status](https://github.com/lmsace/academi/assets/98076459/ce48773d-ac3c-470b-bf4b-f4d2b6ea95a5)
+
+**Title**
+
+With this setting, you can input the text that will serve as the title for Footer Section 4 within the footer area.
+
+![title](https://github.com/lmsace/academi/assets/98076459/8454a33d-4750-4dcb-a3a8-86c078f4efb4)
+
+**Number of Social Media**
+
+Using this setting, first, you need to choose the "Select the number of social media" option. Afterward, click the "Save Changes" button located at the bottom of the settings page. Following this action, the page will refresh, and you'll gain access to options and text fields enabling you to configure the specific number of social media profiles to be displayed within the footer block.
+
+![numberofsocialmedia](https://github.com/lmsace/academi/assets/98076459/de70a410-f6f5-47eb-9c21-35178fadd936)
+
+### Social Media
+
+**Activate your social media**
+
+Using this setting, you have the capability to determine which of your individual social media profiles will be showcased in your footer block. If you choose to uncheck the setting for a particular social media platform, that specific platform will not be displayed in the footer block. This allows you to selectively control which social media icons or links are visible in the footer.
+
+![socialmedia_status](https://github.com/lmsace/academi/assets/98076459/6772d9ea-3776-4e06-baf7-7258f46c9085)
+
+**Icon**
+
+Using this setting, you can input the name of the social media icon you want to use, specifically the part that comes after "fa-". This input will correspond to the appropriate icon in the chosen icon set.
+
+![icon](https://github.com/lmsace/academi/assets/98076459/80973167-7923-4bfb-ad84-db94216f124a)
+
+**URL**
+
+Through this setting, you can provide a URL link that the social media icon will redirect to when clicked by users. This link will determine where visitors are taken when they click on the respective social media icon.
+
+![url](https://github.com/lmsace/academi/assets/98076459/5487d0df-a5c2-4ab9-aa1c-200de428449b)
+
+**Icon Color**
+
+Using this setting, you have the ability to alter the color of your social media icons. If you choose not to change the color of the social media icons, you can leave this field empty, and the icons will be displayed in their default color.
+
+![iconcolor](https://github.com/lmsace/academi/assets/98076459/6a65dcd1-de7d-4667-ab78-99a9be867710)
