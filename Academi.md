@@ -71,11 +71,15 @@ With this setting, you can customize your site's secondary color from the defaul
 
 With this feature, you can modify the header style on the whole site.
 
+![headerstyle](https://github.com/lmsace/academi/assets/98076459/cdcfe7f4-e1cc-4b51-bb33-d19ac0dd282c)
+
    ***Theme Based***: If you select this theme-based option, the menus will be displayed in the bottom header.
+
+![Academi](https://github.com/lmsace/academi/assets/98076459/b7f7d2bf-53f7-4788-8848-6a8dd86d511d)
 
    ***Moodle Based***: If you select this Moodle-based option, menus are displayed in the top header, and the bottom header will be hidden.
 
-![headerstyle](https://github.com/lmsace/academi/assets/98076459/cdcfe7f4-e1cc-4b51-bb33-d19ac0dd282c)
+![Academi](https://github.com/lmsace/academi/assets/98076459/074dabfa-9604-458d-bb0b-8145e95e1c2e)
 
 **Inner Page Content Size**
 
@@ -99,11 +103,16 @@ With this setting, provide the custom pixel value to change the inner page main 
 
 With this setting, you can change the default design of available courses to our theme's design on the front page.
 
+![available_course](https://github.com/lmsace/academi/assets/98076459/c50ba503-cefa-49f1-80c3-e9838d77208d)
+
    ***carousel***: If you select the "carousel" type, the design of available courses will be changed to a slider carousel style.
+
+![Academi](https://github.com/lmsace/academi/assets/98076459/dda8f671-df82-4935-b828-7593ae776902)
 
    ***Moodle Based***: If you select the "Moodle based" type, the design of the available courses will be shown in the Moodle default style.
 
-![available_course](https://github.com/lmsace/academi/assets/98076459/c50ba503-cefa-49f1-80c3-e9838d77208d)
+![available-course](https://github.com/lmsace/academi/assets/98076459/0389d2dc-3a6a-4143-b39b-c299c211f9b1)
+
 
 **Combo List Display Style**
 
@@ -147,6 +156,8 @@ With this setting, you can upload your own preset files to alter the theme's app
 
 
 ## HomePage Slider
+
+![Homeslide](https://github.com/lmsace/academi/assets/98076459/59c097b4-2537-4c3e-9a23-4c88a4ed1d49)
 
 ### Front page Slide show
 
@@ -252,7 +263,7 @@ Step into a realm of versatile designs specially crafted for the Promoted Course
 
 Imagine a fluid and immersive experience, where each course takes center stage in its dedicated space. Visitors are drawn into a journey of exploration, guided by a visual narrative that underscores the value of your educational offerings.
 
-![Academi](https://github.com/lmsace/academi/assets/98076459/8e6a0275-231f-4955-b656-beacdc64dde2)
+![promotedcourse](https://github.com/lmsace/academi/assets/98076459/5f634e15-611c-47ce-9e69-0cd5b6655e70)
 
 **Activate Block**
 
@@ -302,11 +313,15 @@ By utilizing this setting, you can offer a description for the title of the Site
 
 Using this setting, you can choose to display the site feature as either an icon or an image type on the front page.
 
+![icon_image](https://github.com/lmsace/academi/assets/98076459/f4d85791-0d52-48f9-8a01-b9ccb68ba75a)
+
 ***Icon***: By selecting the "Icon" option in the dropdown menu, the site feature will be displayed in an icon-based design on the front page.
+
+![site-feature](https://github.com/lmsace/academi/assets/98076459/4189de64-4615-4782-b8e9-8d474c5f9ca7)
 
 ***Image***: When you choose the "Image" option from the dropdown menu, the site feature will be presented with an image-based design on the front page.
 
-![icon_image](https://github.com/lmsace/academi/assets/98076459/f4d85791-0d52-48f9-8a01-b9ccb68ba75a)
+![Academi](https://github.com/lmsace/academi/assets/98076459/f0c0960d-9179-45b1-994e-64c6acaf55f1)
 
 **Number of Site Features**
 
@@ -350,6 +365,8 @@ With this setting, you can upload a custom image for the "Featured element." We 
 
 In the "Academi" theme, a marketing spot serves as a prominent area where you can effectively highlight important content, products, or promotions on your site's front page. This feature allows you to grab visitors' attention and convey key messages.
 
+![marketing-spot](https://github.com/lmsace/academi/assets/98076459/5e6aeb4d-fbb8-4136-847b-90b3e88c6549)
+
 **Activate Block**
 
 This option enables you to manage the visibility of the Marketing spot block and effectively control the content displayed on the front page.
@@ -385,6 +402,8 @@ Use the provided image upload functionality to select and upload an image file. 
 ## Jumbotron
 
 The Jumbotron block in the "Academi" theme offers a chance to create a powerful initial impact and communicate the core of your site or organization. Its central placement makes it an excellent space for delivering concise, compelling, and visually appealing information.
+
+![Academi](https://github.com/lmsace/academi/assets/98076459/2bb3e96a-9e10-4b6a-969c-67ccb9d0dcc5)
 
 **Activate block**
 
@@ -431,6 +450,8 @@ Our meticulously crafted theme footer block is engineered to provide an unparall
 Moreover, the new footer block introduces an enticing glow, adding a touch of sophistication to the overall design. This subtle radiance draws attention to your footer section, creating an attractive focal point that engages visitors and encourages them to explore further.
 
 Experience the seamless blend of efficiency and aesthetics as our revamped footer block becomes an integral part of your website's identity. Elevate your online presence with a footer that not only delivers essential information but also enhances the visual appeal of your entire website. Welcome to the future of footers – dynamic, engaging, and designed to captivate.
+
+![footer](https://github.com/lmsace/academi/assets/98076459/5375d110-0c34-4bca-94d6-f6c519c7af79)
 
 ### Genral Footer Block
 
