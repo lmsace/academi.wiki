@@ -49,6 +49,8 @@ Here, you can upload a complete logo for use as a decoration. This image will be
 
 ![logo](https://github.com/lmsace/academi/assets/98076459/5a2859ac-88e3-4e5f-a21e-66971015a3ea)
 
+![logo](https://github.com/lmsace/academi/assets/98076459/1cf279d8-fbd3-4f57-bfce-5e08259f2868)
+
 **Favicon**
 
 Here, you can upload a custom image that will be displayed as the favicon for your Moodle website in the browser. If no custom favicon is uploaded, a standard Moodle favicon will be used.
