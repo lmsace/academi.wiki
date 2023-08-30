@@ -1,6 +1,6 @@
 # MOODLE - ACADEMI THEME
 
-Academi is an intelligently responsive theme, free from the constraints of Moodle, making it perfect for your academy. It boasts a clean and highly modern design, ideally suited for your Moodle sites. This theme is entirely responsive, ensuring that your readers can enjoy browsing your site on mobile devices or tablets, guaranteeing a seamless experience. We have introduced a new theme design and added extra new blocks to enhance its functionality."
+Academi is an intelligently responsive theme, free from the constraints of Moodle, making it perfect for your academy. It boasts a clean and highly modern design, ideally suited for your Moodle sites. This theme is entirely responsive, ensuring that your readers can enjoy browsing your site on mobile devices or tablets, guaranteeing a seamless experience. We have introduced a new theme design and added extra new blocks to enhance its functionality.
 
 ## Requirements: ##
 
@@ -13,9 +13,9 @@ This theme requires Moodle 4.0+
 You can install the theme academi plugin using the Moodle plugin installer. Here are the steps to follow:
 
 1. Download the [**Academi**](https://moodle.org/plugins/theme_academi) plugin from the Moodle plugins repository.
-2. Copy folder 'academi' and put into theme folder of your moodle system
+2. Copy folder **Academi** and put into theme folder of your moodle system
 3. Next log in to your Moodle site as an administrator.
-4. Go to "*`Site administration -> Notifications`*" , here on "*`Plugins check`*" page you will see the academi theme in listing.
+4. Go to "*`Site administration -> Notifications`*", here on "*`Plugins check`*" page you will see the academi theme in listing.
 5. Click the "Upgrade Moodle database now" button displayed on bottom of the page.
 6. You will get success message once the theme installed successfully.
 7. By clicking "*`Continue`*" button on success page , you will get options to change the academi theme settings.
@@ -30,7 +30,7 @@ Steps to set academi theme as default theme for your moodle system
 6. Next click the "*`Continue`*" button ,thats it.
 7. Cheers, you have done it !!!
 
-## Usage & Settings
+# Usage & Settings
 
 After installing the theme, it does not do anything to Moodle yet.
 
