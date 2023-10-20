@@ -101,6 +101,20 @@ With this setting, provide the custom pixel value to change the inner page main 
 
 ![customvalue](https://github.com/lmsace/academi/assets/98076459/74fb349c-09c5-43fc-a88f-36ea7cb2b74c)
 
+**Content Font Size**
+
+With this setting, you can choose the desired font size from the available options to customize the text size for your site's content.
+
+   ***Default:*** When you select the "Default" option, the Moodle default font size will be applied to your entire site.
+
+   ***Small:*** When you choose the "Small" option, a font size of "15px" will be applied to your entire site.
+
+   ***Medium:*** When you opt for the "Medium" option, a font size of "17px" will be applied to your entire site.
+
+   ***Large:*** When you select the "Large" option, a font size of "18px" will be applied to your entire site.
+
+![content-font-size](https://github.com/lmsace/academi/assets/98076459/fe9f7018-7262-4088-b26b-0fefc4c95f9a)
+
 **Available Courses Display Style**
 
 With this setting, you can change the default design of available courses to our theme's design on the front page.
