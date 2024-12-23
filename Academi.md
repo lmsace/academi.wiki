@@ -45,6 +45,8 @@ In this tab there are the following settings:
 
 **Logo**
 
+A logo  is  used to aid and promote public identification and recognition.
+
 Here, you can upload a complete logo for use as a decoration. This image will be utilized in the logo across all site pages, including the login page. Feel free to use a high-resolution version, as it will be scaled down as needed.
 
 ![logo](https://github.com/lmsace/academi/assets/98076459/5a2859ac-88e3-4e5f-a21e-66971015a3ea)
@@ -53,108 +55,135 @@ Here, you can upload a complete logo for use as a decoration. This image will be
 
 **Favicon**
 
+A favicon is a small icon that serves as branding for your website. Its main purpose is to help visitors locate your page easier when they have multiple tabs open.
+
+
 Here, you can upload a custom image that will be displayed as the favicon for your Moodle website in the browser. If no custom favicon is uploaded, a standard Moodle favicon will be used.
 
 ![favicon](https://github.com/lmsace/academi/assets/98076459/fc4afb19-af61-4d08-bcb5-c41acffbb293)
 
 **Primary Color**
 
-With this setting, you can customize your site's primary color from the default color.
+Adjust the primary color of your site’s theme to match your branding or preferences. This setting allows you to replace the default color with a custom selection, ensuring consistency across your site's appearance.
 
 ![primarycolor](https://github.com/lmsace/academi/assets/98076459/b58c06e9-4aad-435c-b62f-5696fa5cb224)
 
 **Secondary Color**
 
-With this setting, you can customize your site's secondary color from the default color.
+Customize your site's secondary color to align with your branding or design preferences. This setting allows you to replace the default secondary color, ensuring a cohesive and personalized look for your site.
 
 ![secndarycolor](https://github.com/lmsace/academi/assets/98076459/c97f640d-c4d7-4cb0-a851-52bb0aa5d4e8)
 
 **Header Style**
 
-With this feature, you can modify the header style on the whole site.
+This feature allows you to fully customize the header style across your entire site, providing the flexibility to modify its appearance to better align with your brand and design preferences. You can adjust various elements such as font, color, layout, and positioning, ensuring a cohesive and professional look throughout the site. Customizing the header not only enhances the visual identity of your site but also ensures that the navigation and key information are presented in a way that is both functional and aesthetically pleasing. This setting helps maintain consistency and improves user experience across all pages.
 
 ![headerstyle](https://github.com/lmsace/academi/assets/98076459/cdcfe7f4-e1cc-4b51-bb33-d19ac0dd282c)
 
-   ***Theme Based***: If you select this theme-based option, the menus will be displayed in the bottom header.
+   ***Theme Based***:
+
+ When you select this theme-based option, the site’s menus will be positioned in the bottom header. This layout adjustment allows for a more streamlined and user-friendly design, placing navigation options at the lower part of the header section for easy access, while maintaining a clean and organized page structure. This customization enhances the overall user experience, particularly for users who prefer a bottom-aligned menu style.
 
 ![Academi](https://github.com/lmsace/academi/assets/98076459/b7f7d2bf-53f7-4788-8848-6a8dd86d511d)
 
-   ***Moodle Based***: If you select this Moodle-based option, menus are displayed in the top header, and the bottom header will be hidden.
+   ***Moodle Based***:
+
+ When you select this Moodle-based option, the site’s menus will be displayed in the top header, replacing any previous menu placements. The bottom header will be hidden, streamlining the layout to focus on the top navigation. This design choice creates a more traditional and straightforward user interface, with all navigation options easily accessible at the top of the page. By hiding the bottom header, the site maintains a cleaner, more minimalistic look, while ensuring that the menu remains prominent and user-friendly. This customization helps to optimize the layout for users who prefer top-aligned navigation and a simplified page structure..
 
 ![Academi](https://github.com/lmsace/academi/assets/98076459/074dabfa-9604-458d-bb0b-8145e95e1c2e)
 
 **Inner Page Content Size**
 
-With this setting, you can change the content size option that will serve as the main inner content size across all Moodle inner pages on your site. This selection will not affect the content size of your home page.
+This setting allows you to adjust the content size across all inner pages of your Moodle site, providing greater control over the layout and readability of your content. By modifying this option, you can set a consistent content width for all pages except the homepage, ensuring a unified look throughout the site. This customization enables you to optimize the user experience by tailoring the content's size to suit your design preferences, whether you want a more spacious or compact layout. The homepage content size will remain unaffected by this setting, allowing you to maintain a distinct layout for the homepage if desired..
 
-   ***Container***: If you select the "Container" option, the inner page size will automatically be resized to the moodle container size (1140px).
+   ***Container***: 
 
-   ***Moodle default***: If you select the "Moodle default" option, the inner page size will automatically be resized to the Moodle default container size (830px).
+Selecting the "Container" option will automatically adjust the inner page content to fit within the default Moodle container size of 1140px. This ensures that all inner pages are consistently aligned within a predefined width, creating a neat and organized layout. The container option helps maintain a structured design by limiting the content width, providing a balanced and visually appealing experience across various devices and screen sizes. This setting is ideal for users who want to preserve the standard Moodle layout while ensuring that content is well-contained and easy to read..
 
-   ***Custom***: If you select the "custom" option, provide a pixel size in the following setting, and the main inner page size will be manually customized.
+   ***Moodle default***:
+
+ Selecting the "Moodle default" option will automatically resize the inner page content to the default Moodle container size of 830px. This setting ensures that the content is neatly confined within a narrower layout, consistent with Moodle's standard design. The 830px width provides a clean, focused presentation of content, ideal for users who prefer a more compact layout. It offers a traditional Moodle experience, maintaining uniformity across the site and ensuring that text and other elements are easily readable without stretching across wide screens. This option is best suited for users looking to maintain the default Moodle design while optimizing the content display for standard web formats.
+
+   ***Custom***: 
+
+Selecting the "Custom" option allows you to manually define the inner page size by specifying a custom pixel value in the provided setting. This gives you full control over the width of the content area, allowing you to tailor the layout to your specific design needs. By adjusting the pixel size, you can create a unique and personalized content layout that fits your site’s visual style and functionality requirements. This option is ideal for users who want a fully customized design and are looking to break away from the predefined container sizes, providing flexibility for a distinctive user experience.
 
 ![innercontentsize](https://github.com/lmsace/academi/assets/98076459/b3a5ccf0-d3bb-41e5-b9c2-9c14ac792ce4)
 
 **Page Content Custom Value**
 
-With this setting, provide the custom pixel value to change the inner page main content size.
+This setting allows you to provide a custom pixel value to adjust the main content size of the inner pages. By specifying the desired width in pixels, you can fully customize the layout to fit your design preferences. This gives you precise control over the content area, allowing for a tailored look and feel that aligns with your site's branding and user experience goals.
 
 ![customvalue](https://github.com/lmsace/academi/assets/98076459/74fb349c-09c5-43fc-a88f-36ea7cb2b74c)
 
 **Content Font Size**
 
-With this setting, you can choose the desired font size from the available options to customize the text size for your site's content.
+This setting allows you to select the desired font size from a range of available options, enabling you to customize the text size for your site's content. By adjusting the font size, you can enhance readability and ensure the text aligns with your site's overall design and user experience preferences.
 
-   ***Default:*** When you select the "Default" option, the Moodle default font size will be applied to your entire site.
+   ***Default:***
 
-   ***Small:*** When you choose the "Small" option, a font size of "15px" will be applied to your entire site.
+ Selecting the "Default" option will apply the standard Moodle font size across your entire site. This ensures that the text size remains consistent with the default Moodle theme, providing a familiar and uniform reading experience. Choosing this option is ideal for maintaining the standard layout and appearance, without any changes to the font size, across all pages on your site.
 
-   ***Medium:*** When you opt for the "Medium" option, a font size of "17px" will be applied to your entire site.
+   ***Small:***
 
-   ***Large:*** When you select the "Large" option, a font size of "18px" will be applied to your entire site.
+ When you select the "Small" option, a font size of 15px will be applied to the text across your entire site. This setting creates a more compact appearance, reducing the overall text size and allowing for a more condensed layout. It is ideal for users who prefer a smaller, more concise font to fit more content within the available space without overwhelming the page design.
+
+   ***Medium:*** 
+
+When you select the "Medium" option, a font size of 17px will be applied to the text across your entire site. This provides a balanced and comfortable reading experience, offering a middle ground between smaller and larger text sizes. The 17px font size is ideal for users who want clear readability without excessive space, making it suitable for most content types and improving overall site accessibility.
+
+   ***Large:***
+ When you select the "Large" option, a font size of 18px will be applied to the text across your entire site. This larger font size enhances readability, making the text more accessible, especially for users who prefer a more prominent display. The 18px size is ideal for improving legibility and ensuring a comfortable reading experience, particularly for content-heavy pages or sites with diverse user needs.
 
 ![content-font-size](https://github.com/lmsace/academi/assets/98076459/fe9f7018-7262-4088-b26b-0fefc4c95f9a)
 
 **Available Courses Display Style**
 
-With this setting, you can change the default design of available courses to our theme's design on the front page.
+This setting allows you to override the default design of available courses on the front page, applying your theme's design instead. This ensures that the courses are presented in a style consistent with the overall look and feel of your site, providing a cohesive and customized user experience. By using this setting, you can align the course listings with your branding, enhancing the visual appeal and usability of the front page.
 
 ![available_course](https://github.com/lmsace/academi/assets/98076459/c50ba503-cefa-49f1-80c3-e9838d77208d)
 
-   ***carousel***: If you select the "carousel" type, the design of available courses will be changed to a slider carousel style.
+   ***carousel***: 
 
+If you select the "Carousel" type, the design of available courses will be transformed into a slider carousel style. This layout presents courses in a dynamic, horizontally scrolling format, allowing users to easily browse through course offerings. The carousel style helps save space while providing an interactive and engaging way to showcase courses on the front page, enhancing the overall user experience.
 ![Academi](https://github.com/lmsace/academi/assets/98076459/dda8f671-df82-4935-b828-7593ae776902)
 
-   ***Moodle Based***: If you select the "Moodle based" type, the design of the available courses will be shown in the Moodle default style.
+   ***Moodle Based***:
+
+ If you select the "Moodle Based" type, the available courses will be displayed using the default Moodle design. This layout maintains the traditional Moodle appearance, providing a familiar and consistent interface for users. It ensures that the course listings are presented in the standard Moodle style, offering a simple and straightforward way to view available courses on the front page.
 
 ![available-course](https://github.com/lmsace/academi/assets/98076459/0389d2dc-3a6a-4143-b39b-c299c211f9b1)
 
 
 **Combo List Display Style**
 
-With this setting, you can change how the combo lists are displayed, either as collapsed or expanded type.
+This setting allows you to customize the display of combo lists, giving you the option to show them as either collapsed or expanded. Choosing the collapsed type will initially hide the list options, allowing users to expand them when needed, which helps conserve space and create a cleaner layout. The expanded type, on the other hand, will display all list options by default, providing users with immediate access to all choices. This flexibility helps you optimize the user interface based on your site’s design and usability preferences.
 
-   ***collapsed***: If you select this setting, Combo lists are displayed at collapsed type.
+   ***collapsed***: 
 
-   ***Expanded***: If you select this setting, Combo lists are displayed at expanded type.
+If you select this setting, combo lists will be displayed in a collapsed state by default. This means that the list options will be hidden initially, allowing users to expand them only when needed. This helps conserve space on the page and creates a cleaner, more organized layout, improving the overall user experience.
+
+   ***Expanded***:
+
+ If you select this setting, combo lists will be displayed in an expanded state by default. This means that all list options will be visible immediately, providing users with quick access to all available choices without needing to expand the list. This option is ideal for situations where you want to ensure that users can view all options at once for better accessibility and faster selection.
 
 ![combolsit](https://github.com/lmsace/academi/assets/98076459/128867da-76aa-43a3-9be7-f4f7f7764ad9)
 
 **Login Background Image**
 
-Here, you can upload a background image for the login page.
+This setting allows you to upload a custom background image for the login page. You can choose an image that reflects your site's branding or theme, enhancing the visual appeal and user experience when users access the login screen. Ensure the image is high resolution and optimized for various screen sizes to maintain a professional and polished appearance.
 
 ![loginbg](https://github.com/lmsace/academi/assets/98076459/7021c0cb-8b3b-430c-995f-c8d7cbd611dd)
 
 **Add Back To Top Button**
 
-With this setting, you can control whether or not to enable a "Back to Top" button on your pages.
+This setting allows you to control the visibility of the "Back to Top" button on your pages. When enabled, this button will appear on the site, allowing users to easily navigate back to the top of the page with a single click. This feature improves site usability, especially on long pages, providing a convenient way for users to quickly return to the top without having to scroll manually.
 
 ![backtotopbtn](https://github.com/lmsace/academi/assets/98076459/2b4c7917-2f57-4ab4-8ac7-857bed0507f8)
 
 **Custom CSS**
 
-With this setting, you can customize your CSS style to change the site's appearance.
+This setting allows you to customize the CSS style of your site, enabling you to modify its appearance to better align with your branding and design preferences. By adding custom CSS, you can adjust various visual elements such as colors, fonts, layouts, and spacing, giving you full control over the site's look and feel. This flexibility helps you create a unique user experience and ensures your site reflects your desired aesthetic.
 
 ![customcss](https://github.com/lmsace/academi/assets/98076459/c0b1697a-acb3-4dc2-bbea-2d215ae44e20)
 
@@ -162,11 +191,13 @@ With this setting, you can customize your CSS style to change the site's appeara
 
 **Theme Preset**
 
-With this setting, you can utilize these options to modify the overall appearance of the theme, incorporating a range of diverse designs and styles. Moreover, we offer several preset files for this theme, including ***Academi***, ***Eguru***, ***Klass***, and ***Enlightlite***. We've introduced this new feature to elevate your Moodle experience, and we've also enhanced the design of additional front page blocks for each preset.
+Unlock a world of design possibilities with this setting. Tailor the overall appearance of your theme by choosing from a variety of unique styles and layouts. To make the process even easier, we offer a selection of pre-designed theme presets, including Academi, Eguru, Klass, and Enlightlite. These presets are carefully crafted to enhance your Moodle experience, complete with beautifully designed front-page blocks that ensure a polished, professional look across your site.
+
+This version is more dynamic and emphasizes the flexibility and enhanced features of the setting, making it more appealing to users.
 
 **Additional Theme Preset Files**
 
-With this setting, you can upload your own preset files to alter the theme's appearance.
+Unlock the full potential of your site's design by uploading your own preset files. This feature gives you the flexibility to completely transform the look of your theme, aligning it with your brand’s identity or personal style. With custom preset files, you can easily modify and fine-tune the theme to meet your specific vision, ensuring a unique and captivating user experience that stands out.
 
 ![preset](https://github.com/lmsace/academi/assets/98076459/8024a8c9-b92a-4813-aa55-276891d5ae85)
 
@@ -177,35 +208,35 @@ With this setting, you can upload your own preset files to alter the theme's app
 
 ### Front page Slide show
 
-This feature generates a slideshow with a maximum of twelve slides, allowing you to highlight crucial aspects of your site. The slideshow is designed to be responsive, adjusting the image height based on the screen size. The recommended height is 418px. The width is set to 100%, resulting in a reduced actual height if the width exceeds the screen size. When the screen size is smaller, the height is dynamically decreased without requiring separate images.
+This feature generates a responsive slideshow with up to twelve slides, allowing you to showcase important content or highlight key aspects of your site. The slideshow is designed to automatically adjust the image height based on the screen size for optimal viewing. The recommended height for the images is 418px, while the width is set to 100%, ensuring the slideshow fits seamlessly across different screen sizes. If the screen width exceeds the image's natural size, the height is reduced accordingly. Similarly, for smaller screens, the height dynamically adjusts to maintain a balanced and visually appealing presentation without the need for separate images for different screen sizes.
 
 **Slide Show Display**
 
-With this setting, you have the option to choose whether you want to hide or display the slideshow.
+With this setting, you can choose whether to display or hide the slideshow on your site. Enabling the slideshow will allow images or content to rotate automatically, adding a dynamic element to your site’s design. If you prefer a cleaner or simpler layout, you can disable the slideshow to create a static page without rotating images. This option provides flexibility in how you present visual content on your site.
 
 ![sliderstatus](https://github.com/lmsace/academi/assets/98076459/2b2763be-a9a8-42cc-b576-95b4e6e1af62)
 
 **Auto Play**
 
-With this setting, you can activate automatic scrolling of slides upon page load by using this option. When enabled, the homepage slider will automatically transition between slides without needing user input or interaction.
+With this setting, you can enable automatic scrolling of the slides when the page loads. When activated, the homepage slider will automatically transition between slides, allowing for a smooth, hands-off display of content. This feature enhances user experience by presenting key information or visuals without requiring any interaction, making the homepage more engaging and dynamic.
 
 ![autoplay](https://github.com/lmsace/academi/assets/98076459/074b866a-5da7-44d6-a1d1-c0b23eb79157)
 
 **Pause Time**
 
-With this setting, you can adjust the pause or wait time between each slide change in the slideshow using this option. The value is measured in milliseconds, where 1 second is equivalent to 1000 milliseconds.
+With this setting, you can adjust the pause or wait time between each slide transition in the slideshow. The time is specified in milliseconds, with 1 second being equal to 1000 milliseconds. This option allows you to control how quickly or slowly the slides change, providing flexibility to match the pacing of your content and the overall user experience. You can increase or decrease the interval to ensure that your slideshow moves at a comfortable speed for viewers.
 
 ![pausetime](https://github.com/lmsace/academi/assets/98076459/1ca79ebf-683e-4e4c-8c4c-c2e5d13aa41b)
 
 **Overlay Opacity**
 
-With this setting, you can manage the opacity level of the overlay in the slideshow content using this option. The default value for this option is 0.4, which translates to a 40% opacity. This allows the content behind the overlay to be partially visible.
+With this setting, you can control the opacity level of the overlay in the slideshow content. The default value is set to 0.4, which corresponds to 40% opacity, allowing the content behind the overlay to remain partially visible. By adjusting this value, you can make the overlay more or less transparent, giving you the flexibility to create a more subtle or more prominent effect based on your design preferences. This option helps you balance visibility and aesthetics in the slideshow presentation.
 
 ![overlayopacity](https://github.com/lmsace/academi/assets/98076459/d6c07d3e-a279-43ad-af79-13d423c88505)
 
 **Number of slides**
 
-With this setting, begin by using the "Select the number of slides" option and then click the "Save Changes" button at the bottom of the settings page. Subsequently, the page will reload, and you will be provided with options and text fields for configuring the desired number of slides.
+With this setting, start by selecting the desired number of slides using the "Select the number of slides" option. After making your selection, click the "Save Changes" button at the bottom of the settings page. Once the page reloads, you will be presented with additional options and text fields, allowing you to configure the content and settings for the specified number of slides. This step-by-step process ensures that you can easily customize your slideshow to suit your needs.
 
 ![numberofslide](https://github.com/lmsace/academi/assets/98076459/563fdbc9-5929-429c-88b2-0927998da4a3)
 
@@ -213,135 +244,137 @@ With this setting, begin by using the "Select the number of slides" option and t
 
 **Status**
 
-With this setting, you can regulate the visibility of a specific slide in the homepage slider. Select the "Disable" option for the slide you want to hide. Opting for "Disable" will prevent the slide from being displayed in the homepage slider, effectively concealing it.
+With this setting, you can control the visibility of individual slides in the homepage slider. By selecting the "Disable" option for a specific slide, you can hide it from the slider without deleting it. Choosing "Disable" will prevent that slide from being displayed, effectively concealing it while retaining its settings for future use. This option provides flexibility in managing which slides are visible on your homepage at any given time.
 
 ![stauts](https://github.com/lmsace/academi/assets/98076459/6cbb14d6-292d-497b-bd05-f7d555bea827)
 
 **Slide Image**
 
-Here, you can upload your slide image to be displayed in the homepage slider.
+This setting allows you to upload an image to be displayed as a slide in the homepage slider. You can choose a high-quality image that aligns with your site's content or theme, ensuring it captures the attention of visitors. Once uploaded, the image will be featured as part of the slider, showcasing key information or visuals on the homepage. Be sure to use appropriately sized images for optimal display across various devices and screen sizes.
 
 ![slideimage](https://github.com/lmsace/academi/assets/98076459/ab56d3cf-3112-42d6-9775-d6d3d3e47fd0)
 
 **Slide Content**
 
-With this setting, you can manage the visibility of slider content in the homepage slider. If the option is disabled, the slide content will not be displayed in the homepage slider.
+With this setting, you can control the visibility of the slider content in the homepage slider. If the option is disabled, the content associated with that particular slide will not be shown in the homepage slider. This allows you to selectively hide certain slides without removing them, giving you flexibility in how content is presented on your site.
 
 ![contentstatus](https://github.com/lmsace/academi/assets/98076459/feba0928-f564-4f1c-8aae-95ee73add232)
 
 **Slide Caption**
 
-Using these settings, you can input the text that will be displayed on the slide content in the homepage slider.
+Using these settings, you can enter the text that will appear on the slide content in the homepage slider. This allows you to add relevant titles, descriptions, or calls to action that complement the images in the slider, helping to convey key messages or information to your site visitors. Customize the text to align with your branding and make your slides more engaging.
 
 ![caption](https://github.com/lmsace/academi/assets/98076459/309407ac-576f-4971-9cab-e59d21d364d0)
 
 **Slide Description**
 
-With this setting, you can provide a description for the slide content on the homepage slider.
+With this setting, you can add a description to the slide content in the homepage slider. This description provides additional context or information about the slide, helping to enhance the message and make it more engaging for visitors. You can use this field to highlight key details, promotions, or calls to action, ensuring the slide content is informative and aligned with your site's goals.
 
 ![desc](https://github.com/lmsace/academi/assets/98076459/600901ed-3771-4a37-af4e-dba73f23bf1f)
 
 **Button Text**
 
-With this setting, you can set the text for the button on the slide using this option. If you don't want to include a button on your slide, you can leave this option blank.
+With this setting, you can define the text for the button on the slide. This gives you the flexibility to add a custom call to action, such as "Explore," "Read More," or any other relevant text that encourages user interaction. If you prefer not to include a button on the slide, simply leave this option blank, and no button will be displayed. This allows you to customize the slide content to suit your needs.
 
 ![btntext](https://github.com/lmsace/academi/assets/98076459/1937e839-7054-4c2e-aa70-ebc5f63c3127)
 
 **Button URL**
 
-With this setting, you can establish the link for the button on the slide by using this option. Enter the URL or web address where you want the button to direct users when clicked.
+With this setting, you can define the link for the button on the slide. By entering the desired URL or web address, you specify where users will be directed when they click the button. This feature allows you to guide visitors to relevant pages, promotions, or external content, enhancing the interactivity and functionality of your homepage slider.
 
 ![btnurl](https://github.com/lmsace/academi/assets/98076459/9635683a-038c-41af-8397-09a787d0bd6e)
 
 **Button Target**
 
-With this setting, when you select this option, clicking the button on the slide will open the linked content in a separate browser tab or window, keeping the original page unchanged.
+With this setting, selecting this option will ensure that when users click the button on the slide, the linked content opens in a separate browser tab or window. This keeps the original page intact, allowing users to explore the linked content without navigating away from your site. This option enhances user experience by providing easy access to additional information while maintaining the current page view.
 
 ![btntarget](https://github.com/lmsace/academi/assets/98076459/36d28d76-6583-4605-924e-ac816d81d8e4)
 
 **Content Width**
 
-With this setting, you can modify the content width of the slide by using this option. The content width will be calculated as a percentage of the main grid width. The default value for this option is 50%, which signifies that the content will occupy half of the available space in the slide.
+With this setting, you can adjust the content width of the slide by specifying a percentage of the main grid width. The default value is set to 50%, meaning the content will occupy half of the available space in the slide. This option allows you to control how much space the content takes up, giving you the flexibility to create a balanced layout by adjusting the content width to your preference. You can increase or decrease this percentage to achieve the desired design for your slide.
 
 ![contentwidth](https://github.com/lmsace/academi/assets/98076459/436f0638-9128-4133-8c87-65366d771292)
 
 **Content position**
 
-With this setting, you can specify different positions for the slide content (title, description, and button) within the slide.
+With this setting, you can define the position of the slide content, including the title, description, and button, within the slide. This allows you to choose where the content will appear—whether it's aligned to the left, center, or right, or placed at the top, middle, or bottom of the slide. By customizing the content positioning, you can create a visually appealing and well-structured layout that enhances the user experience and complements the overall design of the slide.
 
 ![contentposition](https://github.com/lmsace/academi/assets/98076459/4150dc73-059a-463b-a900-1efedf3b13ad)
 
 ## Promoted Course
 
-Welcome to the Promoted Courses section, your gateway to showcasing tailored educational offerings on the forefront of your site's front page. With this dynamic feature, you have the power to spotlight your most relevant and captivating courses, right where visitors land.
+An essential feature for showcasing key educational offerings directly on your site’s front page. With this dynamic tool, you can spotlight your most relevant and engaging courses right where visitors first land, ensuring they immediately connect with the best of what your platform has to offer.
 
-Step into a realm of versatile designs specially crafted for the Promoted Courses block. Our team has meticulously developed a range of captivating layouts that seamlessly integrate with your website's aesthetics. Whether you're focused on professional development, academic pursuits, or skill enhancement, this block offers the ideal canvas to highlight the courses that matter most.
+Designed with flexibility in mind, the Promoted Courses block offers a range of stylish layouts carefully crafted to integrate seamlessly with your site's aesthetics. Whether your focus is on professional development, academic enrichment, or skill enhancement, this block provides the perfect space to highlight the courses that will resonate most with your audience.
 
-Imagine a fluid and immersive experience, where each course takes center stage in its dedicated space. Visitors are drawn into a journey of exploration, guided by a visual narrative that underscores the value of your educational offerings.
+Envision an engaging and immersive experience where each course is showcased in its dedicated space. Visitors are guided through an intuitive visual journey, emphasizing the value of your educational content while encouraging exploration and interaction with your offerings. This feature elevates the visibility of your courses, making them easy to discover and enticing to potential learners.
 
 ![promotedcourse](https://github.com/lmsace/academi/assets/98076459/5f634e15-611c-47ce-9e69-0cd5b6655e70)
 
 **Activate Block**
 
-This option enables you to manage the visibility of the promoted course and effectively control the content displayed on the front page.
+This option allows you to manage the visibility of promoted courses, giving you full control over which courses are displayed on the front page. By enabling or disabling specific courses, you can ensure that only the most relevant or important content is highlighted, helping to guide your visitors’ attention to the right offerings at any given time. This feature provides flexibility in content management, allowing you to tailor the front page experience based on current priorities or promotions.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/020497ab-0857-4df2-bec0-1fbf0b422499)
 
 **Title**
 
-With this setting, you can input text for the title of the Promoted Course block on the front page.
+This setting allows you to customize the title of the Promoted Courses block on the front page. By tailoring the title to align with your theme or objectives, you can create a professional and engaging heading that captures attention and encourages visitors to explore the featured courses.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/eb468b0d-d4cf-4826-b532-952d22e0b957)
 
 **Description**
 
-Using this setting, you can provide a description for the title of the promoted course on the site's front page.
-
+Add a description for the title of the Promoted Courses block on the site's front page to provide additional context or details about the highlighted courses. This description helps convey the value of the offerings, sets the tone for what users can expect to learn or achieve, and encourages engagement with the content.
 ![description](https://github.com/lmsace/academi/assets/98076459/416638ee-7aea-4311-a31d-8fc74a92aa3b)
 
 **Promoted Courses**
 
-With this setting, you can provide the IDs of promoted courses separated by commas to display them in the Promoted Course block on the site's front page.
-
+Specify the IDs of the promoted courses, separated by commas, to display them in the Promoted Courses block on the site's front page. This feature enables precise selection of courses, ensuring that the most relevant or important offerings are prominently highlighted to align with the theme and purpose of your site.
 ![pcourses](https://github.com/lmsace/academi/assets/98076459/289a1fac-8c44-4efb-8826-65b10e248a03)
 
 ## Site Features
 
 **Activate Block**
 
-This option allows you to control the visibility of the site features block and effectively manage the content displayed on the front page.
+This option enables you to manage the visibility of the site features block, giving you full control over its display on the front page. By utilizing this setting, you can strategically curate the content presented to visitors, ensuring that only the most relevant and impactful features are showcased. This level of customization helps align the front page with your site’s objectives and enhances the overall user experience.
 
 ![sfeaturestatus](https://github.com/lmsace/academi/assets/98076459/6ba18979-6a7e-42a4-b061-90451a3a809b)
 
 **Title**
 
-With this setting, you can enter text for the title of the Site Features block on the front page.
+Define the title of the Site Features block displayed on the front page to create a clear and engaging heading. Customizing the title ensures alignment with your site's purpose and helps capture visitors' attention effectively.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/24f5a0af-adf7-45ad-9dfe-7c573920d559)
 
 **Description**
 
-By utilizing this setting, you can offer a description for the title of the Site Feature block on the site's front page.
+Provide a description for the title of the Site Features block on the front page to add context and enhance its clarity. This description helps communicate the purpose of the block, guiding visitors and encouraging engagement with the featured content.
 
 ![description](https://github.com/lmsace/academi/assets/98076459/3f4bb01a-4306-4565-afd3-be27f450b114)
 
 **Site Feature Icon / Image**
 
-Using this setting, you can choose to display the site feature as either an icon or an image type on the front page.
+Select the display format for the site feature on the front page, choosing between an icon or an image type. This option allows for a tailored presentation that aligns with your site’s design and enhances visual appeal.
 
 ![icon_image](https://github.com/lmsace/academi/assets/98076459/f4d85791-0d52-48f9-8a01-b9ccb68ba75a)
 
-***Icon***: By selecting the "Icon" option in the dropdown menu, the site feature will be displayed in an icon-based design on the front page.
+***Icon***:
+
+When selecting the "Icon" option from the dropdown menu, the site feature will be displayed using a minimalist, icon-based design on the front page. This format offers a streamlined and visually engaging presentation, aligning with contemporary design trends. It enhances the overall user experience by providing a clean and intuitive layout that effectively highlights the feature while maintaining a modern and professional aesthetic for the site.
 
 ![site-feature](https://github.com/lmsace/academi/assets/98076459/4189de64-4615-4782-b8e9-8d474c5f9ca7)
 
-***Image***: When you choose the "Image" option from the dropdown menu, the site feature will be presented with an image-based design on the front page.
+***Image***: 
+
+Opting for the "Image" option from the dropdown menu presents the site feature using an image-based design. This method enables a more detailed and visually compelling presentation, offering the flexibility to highlight the feature with custom imagery that aligns seamlessly with your site's branding and content strategy.
 
 ![Academi](https://github.com/lmsace/academi/assets/98076459/f0c0960d-9179-45b1-994e-64c6acaf55f1)
 
 **Number of Site Features**
 
-To utilize this setting, start by utilizing the "Select the number of site features" option, then proceed to click the "Save Changes" button located at the bottom of the settings page. Following this action, the page will refresh, and you will gain access to options and text fields for configuring the desired number of site features.
+Begin by selecting the desired number of site features using the "Select the number of site features" option. Afterward, click the "Save Changes" button at the bottom of the settings page. Upon saving, the page will refresh, granting access to additional configuration options and text fields for setting up the chosen number of site features.
 
 ![numbersitefeature](https://github.com/lmsace/academi/assets/98076459/0cacd679-635e-486b-8241-dd181eadd4ac)
 
@@ -349,123 +382,121 @@ To utilize this setting, start by utilizing the "Select the number of site featu
 
 **Activate block**
 
-This option enables you to control the visibility of a specific site feature within the site features block.
+This functionality allows precise control over the visibility of individual site features within the site features block. It enables the display of only the most relevant and strategically important features, ensuring alignment with your site's goals and content strategy.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/a750c095-065d-48c5-bf0f-0969356fa6f8)
 
 **Title**
 
-Using this setting, you can input the text for the title of a specific site feature within the site features block on the front page.
+This functionality enables the customization of the title text for a specific site feature within the site features block on the front page, allowing for precise alignment with the content and overall objectives of the site.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/3d278a89-1b65-49f9-b1f9-880494302763)
 
 **Content**
 
-With this setting, you can enter the content for a specific site feature within the site features block.
+This functionality allows you to input and customize the content for a specific site feature within the site features block. By configuring this setting, you can tailor the displayed content to align with your site's objectives, ensuring that each feature is presented with relevant and engaging information that enhances the overall user experience and supports your site's theme.
 
 ![content](https://github.com/lmsace/academi/assets/98076459/457ee3a5-57f0-4a58-b652-dc71c22f4708)
 
 **Icon**
 
-Using this setting, you can input the name of the icon you want to use for this particular site feature. Only enter what comes after "fa-".
+You can input the name of the icon for a particular site feature by entering only the portion that follows "fa-". This ensures the correct icon is displayed, aligning with the desired visual representation for the feature.
 
 ![icon](https://github.com/lmsace/academi/assets/98076459/ee2c1e98-6214-4eb9-8579-35b7f35ad401)
 
 **Image**
 
-With this setting, you can upload a custom image for the "Featured element." We recommend using images with dimensions of 75 x 75 pixels.
+Upload a custom image for the "Featured Element," with recommended dimensions of 75 x 75 pixels. This ensures optimal display and consistency, enhancing the site's visual appeal while maintaining a professional and cohesive design.
 
 ![image](https://github.com/lmsace/academi/assets/98076459/028f91fe-614b-47e1-928b-61d602fd1b35)
 
 ## Marketing Spot
 
-In the "Academi" theme, a marketing spot serves as a prominent area where you can effectively highlight important content, products, or promotions on your site's front page. This feature allows you to grab visitors' attention and convey key messages.
+In the "Academi" theme, the marketing spot is a strategically placed section designed to highlight key content, products, or promotions on the front page. This feature provides an effective way to capture visitors' attention and showcase important messages, driving engagement and enhancing the visibility of your offerings.
 
 ![marketing-spot](https://github.com/lmsace/academi/assets/98076459/5e6aeb4d-fbb8-4136-847b-90b3e88c6549)
 
 **Activate Block**
 
-This option enables you to manage the visibility of the Marketing spot block and effectively control the content displayed on the front page.
+Control over the visibility of the Marketing Spot block allows precise management of the content displayed on the front page. This functionality ensures that only the most relevant and strategically important content is featured, aligning with your site's objectives and enhancing overall user engagement.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/b60d1d2f-0091-46f2-ac93-55d6e2315c70)
 
 **Title**
 
-Using this setting, you can input text for the title of the Marketing Spot block on the front page.
-Enter a catchy and concise title for the marketing spot. This title will draw the visitors' attention and provide context for the content.
+The title of the Marketing Spot block on the front page can be customized to create a concise and attention-grabbing heading. A well-crafted title not only draws visitors' attention but also provides clear context for the content, enhancing the overall user experience and effectively highlighting key messages or promotions.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/09b7f054-ae56-4ab8-9b38-b2cb68c77359)
 
 **Description**
 
-By utilizing this configuration, you can provide a description for the title of the Marketing Spot on the front page of the site.
+This configuration allows for the addition of a description beneath the title of the Marketing Spot on the front page. Providing a descriptive text enhances the clarity of the featured content, offering visitors more context and reinforcing key messages to drive engagement.
 
 ![description](https://github.com/lmsace/academi/assets/98076459/86c1c8ba-a460-46cc-b904-1ee40ff2015d)
 
 **Content**
 
-Through this setting, you can input the content to be displayed in the Marketing Spot on the front page.
-Add a brief content description that further explains the purpose of the marketing spot or provides more information about what's being showcased.
+Inputting content for the Marketing Spot on the front page enables the addition of a brief description that explains the purpose of the marketing spot or provides more information about the featured content. This enhances clarity and encourages visitor engagement with the highlighted messages.
 
 ![content](https://github.com/lmsace/academi/assets/98076459/95ef5f89-89ce-469c-b579-38435edf46c9)
 
 **Media**
 
-Use the provided image upload functionality to select and upload an image file. Ensure that the image format is one of the supported types, such as .gif, .jpe, .jpeg, .jpg, .png, .svg, or .svgz. This image will visually represent the content you're promoting.
+The image upload functionality enables the selection and upload of an image file in supported formats, including .gif, .jpe, .jpeg, .jpg, .png, .svg, or .svgz. This image will serve as a visual representation of the promoted content, enhancing its appeal and aligning with the overall branding and messaging strategy. By carefully choosing an appropriate image, you can effectively engage visitors and reinforce the purpose of the marketing spot.
 
 ![media](https://github.com/lmsace/academi/assets/98076459/fede2144-1e10-4a0c-890e-199dd5dfda10)
 
 ## Jumbotron
 
-The Jumbotron block in the "Academi" theme offers a chance to create a powerful initial impact and communicate the core of your site or organization. Its central placement makes it an excellent space for delivering concise, compelling, and visually appealing information.
+The Jumbotron block in the "Academi" theme provides an ideal space to make a strong first impression and convey the essence of your site or organization. Positioned prominently, it serves as an effective platform for presenting concise, impactful, and visually engaging content that captures visitors' attention and communicates key messages clearly.
 
 ![Academi](https://github.com/lmsace/academi/assets/98076459/2bb3e96a-9e10-4b6a-969c-67ccb9d0dcc5)
 
 **Activate block**
 
-This option allows you to control the visibility of the Jumbotron block and effectively manage the content displayed on the front page.
+Control over the visibility of the Jumbotron block allows for effective management of the content displayed on the front page. This ensures that only the most relevant and impactful information is featured, aligning with your site's goals and optimizing user engagement.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/66a742ac-a463-4607-8dea-741f4bbdbb15)
 
 **Title**
 
-Utilizing this setting, you can enter text for the title of the Jumbotron block on the front page. Craft a captivating and succinct title for the Jumbotron. This title will capture visitors' attention and offer context for the content.
+The title of the Jumbotron block on the front page can be customized to create a captivating and concise heading. A strategically crafted title serves to immediately capture visitors' attention and provide clear context for the content, ensuring that key messages are communicated effectively and engagingly.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/34c2fc88-9b04-4fd9-b95f-ce8da73569fa)
 
 **Description**
 
-By utilizing this setting, you have the ability to input the content that will be showcased in the Jumbotron on the front page. Include a concise content description that provides additional insight into the purpose of the Jumbotron or offers more details about the content being featured.
+You have the ability to input content for the Jumbotron on the front page, allowing for the inclusion of a concise description that provides further insight into the purpose of the Jumbotron or additional details about the featured content. This ensures clarity and enhances the impact of the message being communicated to visitors.
 
 ![description](https://github.com/lmsace/academi/assets/98076459/40c9b1a5-bdf6-475b-b40f-b5dda5ac4730)
 
 **Button Text**
 
-Using this setting, you can specify the text for the button on the Jumbotron using this option. If you choose not to include a button on your slide, you can leave this field blank.
+Define the text for the button within the Jumbotron to customize its call to action. If a button is not necessary for your slide, the field can be left empty. This allows for flexibility in adjusting the Jumbotron to align with your site’s design and goals.
 
 ![btntext](https://github.com/lmsace/academi/assets/98076459/d5e424b8-7feb-4176-abe6-47ced48059a1)
 
 **Button Link**
 
-Through this setting, you can define the link for the button on the Jumbotron using this option. Input the URL or web address where you want the button to redirect users when it's clicked.
+Define the link for the button within the Jumbotron by specifying the URL or web address to which users will be redirected upon clicking. This feature facilitates seamless navigation, directing visitors to relevant pages or external resources, and enhances the overall user experience in alignment with the site’s objectives.
 
 ![btnlink](https://github.com/lmsace/academi/assets/98076459/83cf5594-b8d9-469a-b0f4-0cb3b8bf6283)
 
 **Button target**
 
-Through this setting, upon selecting this option, clicking the button on the Jumbotron will result in opening the linked content in a separate browser tab or window. This action preserves the original page without any changes.
+By selecting this option, clicking the button within the Jumbotron will open the linked content in a new browser tab or window. This functionality ensures that the original page remains intact, allowing users to explore the linked content without navigating away from the current page, thereby preserving the overall user experience.
 
 ![btntarget](https://github.com/lmsace/academi/assets/98076459/2e36b6a3-f579-451e-871b-da6919318e38)
 
 ## Footer
 
-Discover our enhanced and highly responsive theme footer block, meticulously designed to elevate both functionality and visual appeal. With an additional footer block that seamlessly integrates, your website's footer is about to undergo a captivating transformation.
+Introducing our enhanced, highly responsive theme footer block, expertly crafted to elevate both functionality and aesthetics. With the addition of a new footer block that seamlessly integrates into your site, your website’s footer is poised for a captivating transformation.
 
-Our meticulously crafted theme footer block is engineered to provide an unparalleled user experience. Its enhanced responsiveness ensures optimal display across various devices, from desktops to smartphones, making your website accessible to a wider audience.
+The redesigned footer block is optimized for an exceptional user experience, offering enhanced responsiveness across various devices, from desktops to smartphones. This ensures your website remains accessible and visually appealing to a broader audience, regardless of screen size.
 
-Moreover, the new footer block introduces an enticing glow, adding a touch of sophistication to the overall design. This subtle radiance draws attention to your footer section, creating an attractive focal point that engages visitors and encourages them to explore further.
+Incorporating a subtle glow effect, the new footer block adds an elegant touch of sophistication to your site’s design. This radiant feature draws attention to the footer section, creating a visual focal point that engages visitors and encourages further exploration.
 
-Experience the seamless blend of efficiency and aesthetics as our revamped footer block becomes an integral part of your website's identity. Elevate your online presence with a footer that not only delivers essential information but also enhances the visual appeal of your entire website. Welcome to the future of footers – dynamic, engaging, and designed to captivate.
+Experience the perfect blend of efficiency and elegance as our revamped footer block becomes an integral part of your site’s identity. Elevate your online presence with a footer that not only delivers key information but also enhances the overall aesthetic of your website. Step into the future of footers—dynamic, engaging, and designed to captivate.
 
 ![footer](https://github.com/lmsace/academi/assets/98076459/5375d110-0c34-4bca-94d6-f6c519c7af79)
 
@@ -473,19 +504,19 @@ Experience the seamless blend of efficiency and aesthetics as our revamped foote
 
 **Footer background Image**
 
-In this section, you have the option to upload a background image for the footer block. If you choose to leave this section empty, the default background color will be displayed instead. This allows you to customize the visual appearance of the footer block according to your preferences.
+The option to upload a custom background image for the footer block allows you to personalize its visual appearance. If no image is uploaded, the default background color will be displayed, providing flexibility to customize the footer to suit your site's design preferences.
 
 ![footerbg](https://github.com/lmsace/academi/assets/98076459/ca5b26e9-f643-4d93-aef5-b2e621eae31b)
 
 **Footer Overlay Opacity**
 
-Using this setting, you can regulate the opacity level of the overlay within the footer block. This option is effective when a footer background image is present. The default value for this setting is 0.4, resulting in a 40% opacity for the overlay. This transparency enables the content behind it to be partially visible, creating a layered visual effect.
+The opacity level of the overlay within the footer block can be adjusted, particularly when a background image is applied. With a default value of 0.4, the overlay achieves 40% transparency, allowing the content behind it to remain partially visible. This subtle transparency creates a layered visual effect, adding depth and enhancing the overall design of the footer.
 
 ![footeropacity](https://github.com/lmsace/academi/assets/98076459/317368e3-68ae-4280-b8be-a9134d515793)
 
 **Copyright**
 
-Using this setting, you can input the copyright information for your site. This copyright notice will be displayed at the bottom of the footer block.
+Input the copyright information for your site to be displayed at the bottom of the footer block. This ensures that the footer includes the necessary legal notice, reinforcing your site’s professionalism and compliance with copyright regulations.
 
 ![copyright](https://github.com/lmsace/academi/assets/98076459/91e2732a-db60-42f5-b348-61bb6b9075ac)
 
@@ -493,31 +524,31 @@ Using this setting, you can input the copyright information for your site. This 
 
 **Activate block**
 
-Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+To deactivate the footer block, uncheck the "Activate this block" checkbox. This action will disable the block, preventing it from being displayed on the site. It provides the flexibility to customize the footer section according to your needs, allowing you to selectively show or hide specific elements based on your design preferences.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/492297be-2fb6-46d2-afe4-4f7ff196d414)
 
 **Title**
 
-Using this setting, you can input the text for the title of Footer Section 1 in the footer area.
+Input the text for the title of Footer Section 1 in the footer area to customize the heading displayed within that section. This allows you to tailor the footer content, ensuring it aligns with your site’s structure and provides clear context to visitors.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/a7460896-ba04-44fd-a05d-e4ed1e2a1612)
 
 **Footerlogo Enable**
 
-By utilizing this setting, you can manage the visibility of the Footer logo, choosing to either display or hide it within the footer.
+Manage the visibility of the Footer logo by choosing to display or hide it within the footer section. This option offers flexibility, allowing you to customize the footer layout to align with your site’s branding and design preferences.
 
 ![footerlogostatus](https://github.com/lmsace/academi/assets/98076459/7453182d-4c8b-44da-8508-d42da0e40e74)
 
 **Footer logo**
 
-You can upload your custom footer logo here if you wish to add it to the footer. The recommended dimensions for the image are 80 pixels in height and a reasonable width, with a minimum width of 205 pixels to ensure it fits appropriately within the footer.
+To feature a custom footer logo in the footer section, ensure the image meets the recommended dimensions of 80 pixels in height and a minimum width of 205 pixels. This ensures proper alignment and maintains a polished, professional appearance within the footer.
 
 ![footerlogo](https://github.com/lmsace/academi/assets/98076459/6558bda4-edd5-4dea-8393-0f62055b9394)
 
 **Footnote**
 
-Through this setting, you have the ability to input the content that you intend to display within the footer block. This setting is useful for showcasing your site's information or presenting other activities within the footer block.
+Content for the footer block can be customized to showcase important site information or highlight other relevant activities. By tailoring the footer content, you can effectively present key details, such as contact information, links, or additional sections, enhancing user experience and aligning the footer with your site’s overall objectives.
 
 ![footernote](https://github.com/lmsace/academi/assets/98076459/25605c21-eee8-40fa-b34a-2c4f3823583c)
 
@@ -525,13 +556,13 @@ Through this setting, you have the ability to input the content that you intend 
 
 **Activate Block**
 
-Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+To deactivate the footer block, simply uncheck the "Activate this block" checkbox. This will disable the block, ensuring it is no longer displayed within the footer section. This functionality offers greater control over the footer layout, allowing you to customize the footer content according to your site's specific design and functional requirements.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/e68faccf-0684-433c-b114-ca90f8afd0e4)
 
 **Title**
 
-With this setting, you can input the text that will serve as the title for Footer Section 2 within the footer area.
+Input the text for the title of Footer Section 2 within the footer area to customize the heading displayed in that section. This allows you to structure the footer content effectively, ensuring it aligns with the overall design and provides clear context for visitors.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/f674c565-7045-403e-b105-01f4019f37d1)
 
@@ -545,31 +576,30 @@ By utilizing this setting, you have the capability to set up custom Info Links t
 
 **Activate Block**
 
-Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+To deactivate the block in the footer section, uncheck the "Activate this block" checkbox. This will prevent the block from being displayed, allowing for a more tailored and flexible footer layout based on your site’s requirements.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/dd96308f-67c5-4930-a660-51d8071bb643)
 
 **Title**
 
-With this setting, you can input the text that will serve as the title for Footer Section 3 within the footer area.
+Input the text for the title of Footer Section 3 within the footer area to customize the heading for that section. This allows you to organize the footer content effectively, providing clear context and enhancing the overall structure of the footer.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/77bfdd2d-b637-4c7a-88fc-acc5e3030e08)
 
 **Address**
 
-Through this setting, you can input your address details, and these details will be displayed in the footer block. This is a way to share your address information with visitors through the footer section of your site.
+This setting allows you to input your address details, which will then be displayed in the footer block of your site. By including this information, you provide visitors with easy access to your physical location, enhancing transparency and offering a convenient reference point. This feature helps improve user experience by ensuring essential contact details are readily available in the footer section.
 
 ![address](https://github.com/lmsace/academi/assets/98076459/945a7e6b-bd07-43b3-b8dd-b1a2ce94433a)
 
 **Email**
 
-Using this setting, you can input your email address to be displayed in the footer block. This feature makes it easier for visitors to contact you by providing a visible email contact in the footer section.
-
+Inputting your email address for display in the footer block provides visitors with a clear and accessible means of contact. Displaying the email address in the footer enhances communication and offers a professional touch, making it easier for users to reach out for inquiries or support.
 ![email](https://github.com/lmsace/academi/assets/98076459/d82071e2-3ab4-4be4-af87-c957be556a57)
 
 **Phone No**
 
-By utilizing this setting, you can input your phone number to be displayed in the footer block. This feature is helpful for visitors who may need to contact you via phone, as it provides a visible phone number within the footer section for easy access.
+Input your phone number to be displayed in the footer block, providing visitors with a clear and easily accessible way to contact you by phone. This feature enhances communication by making your contact number readily available, offering a convenient option for users who prefer to reach out via phone.
 
 ![phonenumber](https://github.com/lmsace/academi/assets/98076459/b93e6b6a-7996-4514-86af-a5a8920df4e3)
 
@@ -577,19 +607,19 @@ By utilizing this setting, you can input your phone number to be displayed in th
 
 **Activate Block**
 
-Through this setting, if you want to deactivate this block in the footer section, simply uncheck the "Activate this block" checkbox.
+To deactivate the block in the footer section, uncheck the "Activate this block" checkbox. This will remove the block from the footer, allowing for a more streamlined and customized footer layout according to your site’s needs.
 
 ![status](https://github.com/lmsace/academi/assets/98076459/ce48773d-ac3c-470b-bf4b-f4d2b6ea95a5)
 
 **Title**
 
-With this setting, you can input the text that will serve as the title for Footer Section 4 within the footer area.
+Customize the title for Footer Section 4 by inputting the desired text. This allows you to structure the footer content effectively, ensuring that each section is clearly defined and easy for visitors to navigate. A well-defined title enhances the footer’s organization, contributing to a more polished and professional presentation of key information on your site.
 
 ![title](https://github.com/lmsace/academi/assets/98076459/8454a33d-4750-4dcb-a3a8-86c078f4efb4)
 
 **Number of Social Media**
 
-Using this setting, first, you need to choose the "Select the number of social media" option. Afterward, click the "Save Changes" button located at the bottom of the settings page. Following this action, the page will refresh, and you'll gain access to options and text fields enabling you to configure the specific number of social media profiles to be displayed within the footer block.
+To configure the social media profiles displayed in the footer block, first select the desired number of social media profiles. After making your selection, click the "Save Changes" button at the bottom of the settings page. Once the page refreshes, you will be able to access additional options and text fields to input the specific social media profiles you wish to display in the footer. This allows for seamless integration of social media links, enhancing connectivity and user engagement.
 
 ![numberofsocialmedia](https://github.com/lmsace/academi/assets/98076459/de70a410-f6f5-47eb-9c21-35178fadd936)
 
@@ -597,24 +627,24 @@ Using this setting, first, you need to choose the "Select the number of social m
 
 **Activate your social media**
 
-Using this setting, you have the capability to determine which of your individual social media profiles will be showcased in your footer block. If you choose to uncheck the setting for a particular social media platform, that specific platform will not be displayed in the footer block. This allows you to selectively control which social media icons or links are visible in the footer.
+This setting allows you to select which individual social media profiles will be displayed in the footer block. By unchecking the setting for a specific platform, you can prevent that platform’s icon or link from appearing in the footer. This provides greater control over the visibility of social media links, enabling you to showcase only the platforms most relevant to your audience or business needs.
 
 ![socialmedia_status](https://github.com/lmsace/academi/assets/98076459/6772d9ea-3776-4e06-baf7-7258f46c9085)
 
 **Icon**
 
-Using this setting, you can input the name of the social media icon you want to use, specifically the part that comes after "fa-". This input will correspond to the appropriate icon in the chosen icon set.
+Input the name of the social media icon you wish to use, specifically the portion that follows "fa-". This will correspond to the relevant icon from the selected icon set, allowing you to display the appropriate social media icon in the footer block.
 
 ![icon](https://github.com/lmsace/academi/assets/98076459/80973167-7923-4bfb-ad84-db94216f124a)
 
 **URL**
 
-Through this setting, you can provide a URL link that the social media icon will redirect to when clicked by users. This link will determine where visitors are taken when they click on the respective social media icon.
+Provide a URL link for each social media icon, specifying where users will be redirected upon clicking the icon. This link directs visitors to the corresponding social media profile or page, ensuring seamless navigation and engagement with your social media channels.
 
 ![url](https://github.com/lmsace/academi/assets/98076459/5487d0df-a5c2-4ab9-aa1c-200de428449b)
 
 **Icon Color**
 
-Using this setting, you have the ability to alter the color of your social media icons. If you choose not to change the color of the social media icons, you can leave this field empty, and the icons will be displayed in their default color.
+Alter the color of your social media icons by specifying a custom color. If you prefer to keep the default color, simply leave this field empty, and the icons will retain their original appearance. This option provides flexibility in aligning the social media icons with your site's design and branding.
 
 ![iconcolor](https://github.com/lmsace/academi/assets/98076459/6a65dcd1-de7d-4667-ab78-99a9be867710)
