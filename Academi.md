@@ -30,6 +30,7 @@ Steps to set the academi theme as the default theme for your Moodle system
 6. Next, click the "*`Continue`*" button, that's it.
 7. Cheers, you have done it !!!
 
+
 **Important:**
 
 Before upgrading the Academi theme to the latest version, please ensure you completely back up both the theme files and the database. This precaution allows you to safely revert to the previous state in case any issues arise during the upgrade process.
