@@ -4,7 +4,7 @@ Academi is an intelligently responsive theme, free from the constraints of Moodl
 
 ## Requirements: ##
 
-This theme requires Moodle 4.0+
+This theme requires Moodle 5.0
 
 # Installation and Initial Setup
 
@@ -15,10 +15,10 @@ You can install the theme academi plugin using the Moodle plugin installer. Here
 1. Download the [**Academi**](https://moodle.org/plugins/theme_academi) plugin from the Moodle plugins repository.
 2. Copy the folder **Academi** and put it into the theme folder of your Moodle system
 3. Next, log in to your Moodle site as an administrator.
-4. Go to "*`Site administration -> Notifications`*", here on "*`Plugins check`*" page you will see the academi theme in listing.
+4. Go to "*` Site administration -> Notifications`*", here on "*` Plugins check`*" page, you will see the academi theme in the listing.
 5. Click the "Upgrade Moodle database now" button displayed at the bottom of the page.
 6. You will get a success message once the theme is installed successfully.
-7. By clicking "*`Continue`*" button on success page , you will get options to change the academi theme settings.
+7. By clicking the "*` Continue`*" button on the success page, you will get options to change the academi theme settings.
 
 Steps to set the academi theme as the default theme for your Moodle system
 
@@ -648,8 +648,8 @@ Provide a URL link for each social media icon, specifying where users will be re
 
 ![url](https://github.com/lmsace/academi/assets/98076459/5487d0df-a5c2-4ab9-aa1c-200de428449b)
 
-**Icon Color**
+**Icon Colour**
 
-Alter the color of your social media icons by specifying a custom color. If you prefer to keep the default color, simply leave this field empty, and the icons will retain their original appearance. This option provides flexibility in aligning the social media icons with your site's design and branding.
+Alter the colour of your social media icons by specifying a custom colour. If you prefer to keep the default colour, simply leave this field empty, and the icons will retain their original appearance. This option provides flexibility in aligning the social media icons with your site's design and branding.
 
 ![iconcolor](https://github.com/lmsace/academi/assets/98076459/6a65dcd1-de7d-4667-ab78-99a9be867710)
