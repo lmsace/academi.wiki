@@ -1,6 +1,6 @@
 # MOODLE - ACADEMI THEME
 
-Academi is an intelligently responsive theme, free from the constraints of Moodle, making it perfect for your academy. It boasts a clean and highly modern design, ideally suited for your Moodle sites. This theme is entirely responsive, ensuring that your readers can enjoy browsing your site on mobile devices or tablets, guaranteeing a seamless experience. We have introduced a new theme design and added extra new blocks to enhance its functionality.
+Academi is an intelligently responsive theme, free from the constraints of Moodle, making it perfect for your academy. It boasts a clean and highly modern design, ideally suited for your Moodle sites. This theme is entirely responsive, ensuring that your readers can enjoy browsing your site on mobile devices or tablets, guaranteeing a seamless experience. We have introduced a new theme design and added new blocks to enhance its functionality.
 
 ## Requirements: ##
 
@@ -13,26 +13,29 @@ This theme requires Moodle 4.0+
 You can install the theme academi plugin using the Moodle plugin installer. Here are the steps to follow:
 
 1. Download the [**Academi**](https://moodle.org/plugins/theme_academi) plugin from the Moodle plugins repository.
-2. Copy folder **Academi** and put into theme folder of your moodle system
-3. Next log in to your Moodle site as an administrator.
+2. Copy the folder **Academi** and put it into the theme folder of your Moodle system
+3. Next, log in to your Moodle site as an administrator.
 4. Go to "*`Site administration -> Notifications`*", here on "*`Plugins check`*" page you will see the academi theme in listing.
-5. Click the "Upgrade Moodle database now" button displayed on bottom of the page.
-6. You will get success message once the theme installed successfully.
+5. Click the "Upgrade Moodle database now" button displayed at the bottom of the page.
+6. You will get a success message once the theme is installed successfully.
 7. By clicking "*`Continue`*" button on success page , you will get options to change the academi theme settings.
 
-Steps to set academi theme as default theme for your moodle system
+Steps to set the academi theme as the default theme for your Moodle system
 
-1. Login as site administrator.
+1. Log in as the site administrator.
 2. Go to "*`Site administration -> Appearance -> Themes -> Theme selector`*".
 3. Click the "Change theme" button for device type as "Default"
 4. It will list all the available themes for "Default device"
-5. Then click "Use theme" button on "Academi theme"
-6. Next click the "*`Continue`*" button ,thats it.
+5. Then click the "Use theme" button on the "Academi theme"
+6. Next, click the "*`Continue`*" button, that's it.
 7. Cheers, you have done it !!!
+
+****Important**:**
+Before upgrading the Academi theme to the latest version, please ensure you completely back up both the theme files and the database. This precaution allows you to safely revert to the previous state in case any issues arise during the upgrade process.
 
 # Usage & Settings
 
-After installing the theme, it does not do anything to Moodle yet.
+After installing the theme, it has not done anything to Moodle yet.
 
 To configure the theme and its behaviour, please visit:
 "*`Site administration -> Appearance -> Themes -> Academi`*".
@@ -41,11 +44,11 @@ There, you find multiple setting pages:
 
 ## General
 
-In this tab there are the following settings:
+In this tab, there are the following settings:
 
 **Logo**
 
-A logo  is  used to aid and promote public identification and recognition.
+A logo is used to aid and promote public identification and recognition.
 
 Here, you can upload a complete logo for use as a decoration. This image will be utilized in the logo across all site pages, including the login page. Feel free to use a high-resolution version, as it will be scaled down as needed.
 
@@ -55,28 +58,28 @@ Here, you can upload a complete logo for use as a decoration. This image will be
 
 **Favicon**
 
-A favicon is a small icon that serves as branding for your website. Its main purpose is to help visitors locate your page easier when they have multiple tabs open.
+A favicon is a small icon that serves as branding for your website. Its main purpose is to help visitors locate your page more easily when they have multiple tabs open.
 
 
 Here, you can upload a custom image that will be displayed as the favicon for your Moodle website in the browser. If no custom favicon is uploaded, a standard Moodle favicon will be used.
 
 ![favicon](https://github.com/lmsace/academi/assets/98076459/fc4afb19-af61-4d08-bcb5-c41acffbb293)
 
-**Primary Color**
+**Primary Colour**
 
-Adjust the primary color of your site’s theme to match your branding or preferences. This setting allows you to replace the default color with a custom selection, ensuring consistency across your site's appearance.
+Adjust the primary colour of your site’s theme to match your branding or preferences. This setting allows you to replace the default colour with a custom selection, ensuring consistency across your site's appearance.
 
 ![primarycolor](https://github.com/lmsace/academi/assets/98076459/b58c06e9-4aad-435c-b62f-5696fa5cb224)
 
-**Secondary Color**
+**Secondary Colour**
 
-Customize your site's secondary color to align with your branding or design preferences. This setting allows you to replace the default secondary color, ensuring a cohesive and personalized look for your site.
+Customize your site's secondary colour to align with your branding or design preferences. This setting allows you to replace the default secondary color, ensuring a cohesive and personalized look for your site.
 
 ![secndarycolor](https://github.com/lmsace/academi/assets/98076459/c97f640d-c4d7-4cb0-a851-52bb0aa5d4e8)
 
 **Header Style**
 
-This feature allows you to fully customize the header style across your entire site, providing the flexibility to modify its appearance to better align with your brand and design preferences. You can adjust various elements such as font, color, layout, and positioning, ensuring a cohesive and professional look throughout the site. Customizing the header not only enhances the visual identity of your site but also ensures that the navigation and key information are presented in a way that is both functional and aesthetically pleasing. This setting helps maintain consistency and improves user experience across all pages.
+This feature allows you to fully customize the header style across your entire site, providing the flexibility to modify its appearance to better align with your brand and design preferences. You can adjust various elements such as font, colour, layout, and positioning, ensuring a cohesive and professional look throughout the site. Customizing the header not only enhances the visual identity of your site but also ensures that the navigation and key information are presented in a way that is both functional and aesthetically pleasing. This setting helps maintain consistency and improves user experience across all pages.
 
 ![headerstyle](https://github.com/lmsace/academi/assets/98076459/cdcfe7f4-e1cc-4b51-bb33-d19ac0dd282c)
 
@@ -88,7 +91,7 @@ This feature allows you to fully customize the header style across your entire s
 
    ***Moodle Based***:
 
- When you select this Moodle-based option, the site’s menus will be displayed in the top header, replacing any previous menu placements. The bottom header will be hidden, streamlining the layout to focus on the top navigation. This design choice creates a more traditional and straightforward user interface, with all navigation options easily accessible at the top of the page. By hiding the bottom header, the site maintains a cleaner, more minimalistic look, while ensuring that the menu remains prominent and user-friendly. This customization helps to optimize the layout for users who prefer top-aligned navigation and a simplified page structure..
+ When you select this Moodle-based option, the site’s menus will be displayed in the top header, replacing any previous menu placements. The bottom header will be hidden, streamlining the layout to focus on the top navigation. This design choice creates a more traditional and straightforward user interface, with all navigation options easily accessible at the top of the page. By hiding the bottom header, the site maintains a cleaner, more minimalistic look while ensuring that the menu remains prominent and user-friendly. This customization helps to optimize the layout for users who prefer top-aligned navigation and a simplified page structure..
 
 ![Academi](https://github.com/lmsace/academi/assets/98076459/074dabfa-9604-458d-bb0b-8145e95e1c2e)
 
